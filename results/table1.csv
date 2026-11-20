@@ -1,0 +1,19 @@
+Characteristic,"Adenoma, n = 55: n or median","Adenoma, n = 55: % or IQR","Hyperplastic polyp, n = 54: n or median","Hyperplastic polyp, n = 54: % or IQR"
+Recordings with at least one lesion,36,,24,
+Size 5 mm or smaller,44,80.0,52,96.3
+Proximal colon,36,65.5,4,7.4
+From clinical study 001,16,29.1,7,13.0
+From clinical study 002,7,12.7,31,57.4
+From clinical study 003,17,30.9,14,25.9
+From clinical study 004,15,27.3,2,3.7
+First view shorter than 1 s,13,23.6,16,29.6
+First view shorter than 2 s,30,54.5,24,44.4
+First seen during insertion,7,12.7,11,20.4
+"Duration of the first view, s",1.87,1.04–3.94,2.38,0.85–9.05
+"Box at the first frame, % of screen",0.40,0.21–0.86,0.58,0.29–0.82
+"Box during the longest view, % of screen",3.35,2.14–8.24,3.19,1.99–5.06
+"Separate views, number",12,8–23.5,8.5,5.2–13
+"Time until seen again, s",1.23,0.60–2.15,0.67,0.37–1.35
+"Time until a view of 2 s or longer, s",1.43,0.00–4.06,0.00,0.00–2.36
+"Time until the longest view, s",24.0,10.0–64.1,23.8,7.3–40.6
+"Time until the last annotated frame, min",2.1,1.3–3.6,1.7,1.0–2.4

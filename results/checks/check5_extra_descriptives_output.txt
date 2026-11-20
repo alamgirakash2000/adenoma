@@ -1,0 +1,93 @@
+
+===== AD (n = 55)
+1. first appearance with internal unannotated gap: 11 of 55 (20.0%); unannotated time in those: 0.040 (0.033 to 0.073) s
+   first appearance shorter under strict-continuous rule than 0.2 s rule: 11 of 55
+2. first appearance is the longest episode: 3 of 55 (5.5%)
+3. first-appearance share of total visible time, median (IQR): 0.019 (0.011 to 0.050)
+   first-appearance span / longest-episode span, median (IQR): 0.061 (0.030 to 0.132)
+   lesions with a single episode in the whole recording (0.2 s rule): 0
+4. exact loss minus duration-only prediction (visible time):
+   r= 1: mean 0.15 pp (95% CI -0.00 to 0.36); exact/prediction ratio 1.012; lesions with gap > 0.1 pp: 2; largest 4.0 pp; vs span-based prediction mean 0.62 pp
+   r= 2: mean -0.00 pp (95% CI -0.00 to 0.00); exact/prediction ratio 1.000; lesions with gap > 0.1 pp: 0; largest 0.0 pp; vs span-based prediction mean 0.12 pp
+   r= 5: mean 0.00 pp (95% CI 0.00 to 0.01); exact/prediction ratio 1.006; lesions with gap > 0.1 pp: 1; largest 0.1 pp; vs span-based prediction mean 0.30 pp
+   r=10: mean 0.00 pp (95% CI 0.00 to 0.00); exact/prediction ratio nan; lesions with gap > 0.1 pp: 0; largest 0.0 pp; vs span-based prediction mean 0.00 pp
+5. lesions with any loss at 1 frame/s:
+      uid   fps  size_mm            site  first_span_s_g02  first_visible_s_g02  n_episodes_g02  loss_r1_g02  fvis_r1  loss_r2_g02  fvis_r2
+001-009_1 29.97     17.0           sigma             0.200                0.167              17        0.833    0.833        0.666    0.666
+003-005_2 25.00     10.0      transverse             0.200                0.200              22        0.800    0.800        0.600    0.600
+001-004_2 29.97      6.0      transverse             0.267                0.267              10        0.733    0.733        0.466    0.466
+001-007_3 29.97      2.0       ascending             0.300                0.300              16        0.700    0.700        0.399    0.399
+003-006_1 25.00      3.0      transverse             0.360                0.360              42        0.640    0.640        0.280    0.280
+004-009_1 29.97      2.0          rectum             0.501                0.501              13        0.499    0.499        0.000    0.000
+001-003_1 29.97      3.0      descending             0.534                0.534              24        0.466    0.466        0.000    0.000
+003-002_1 25.00      3.0       ascending             0.560                0.560              20        0.440    0.440        0.000    0.000
+003-013_3 25.00      4.0      descending             0.640                0.640              11        0.360    0.360        0.000    0.000
+001-003_2 29.97      2.0       ascending             0.734                0.667              15        0.333    0.333        0.000    0.000
+004-012_1 29.97      3.0 hepatic_flexure             0.701                0.701              10        0.299    0.299        0.000    0.000
+003-003_5 25.00      3.0           sigma             1.040                0.840              36        0.200    0.160        0.000    0.000
+004-008_1 29.97      6.0      descending             0.868                0.868               8        0.132    0.132        0.000    0.000
+002-007_2 25.00      1.0       ascending             1.200                1.160              17        0.040    0.000        0.000    0.000
+002-003_7 25.00      4.0           sigma             0.960                0.960              10        0.040    0.040        0.000    0.000
+6. probability first kept annotated frame comes > 1 s after first appearance (mean), and never kept anywhere in the recording (mean):
+   r= 1: delay>1 s 11.1%; never 0.00%; mean delay 0.763 s, max 3.32 s
+   r= 2: delay>1 s 3.7%; never 0.00%; mean delay 0.293 s, max 1.21 s
+   r= 5: delay>1 s 0.3%; never 0.00%; mean delay 0.086 s, max 0.28 s
+   r=10: delay>1 s 0.0%; never 0.00%; mean delay 0.033 s, max 0.03 s
+   native fps among AD: {29.97: 33, 25.0: 22}
+
+===== HP (n = 54)
+1. first appearance with internal unannotated gap: 13 of 54 (24.1%); unannotated time in those: 0.160 (0.120 to 0.200) s
+   first appearance shorter under strict-continuous rule than 0.2 s rule: 13 of 54
+2. first appearance is the longest episode: 7 of 54 (13.0%)
+3. first-appearance share of total visible time, median (IQR): 0.033 (0.013 to 0.123)
+   first-appearance span / longest-episode span, median (IQR): 0.105 (0.031 to 0.366)
+   lesions with a single episode in the whole recording (0.2 s rule): 0
+4. exact loss minus duration-only prediction (visible time):
+   r= 1: mean -0.00 pp (95% CI -0.00 to 0.00); exact/prediction ratio 1.000; lesions with gap > 0.1 pp: 0; largest 0.0 pp; vs span-based prediction mean -0.00 pp
+   r= 2: mean -0.00 pp (95% CI -0.00 to 0.00); exact/prediction ratio 1.000; lesions with gap > 0.1 pp: 0; largest 0.0 pp; vs span-based prediction mean -0.00 pp
+   r= 5: mean -0.00 pp (95% CI -0.00 to 0.00); exact/prediction ratio 1.000; lesions with gap > 0.1 pp: 0; largest 0.0 pp; vs span-based prediction mean -0.00 pp
+   r=10: mean 0.00 pp (95% CI 0.00 to 0.00); exact/prediction ratio 1.000; lesions with gap > 0.1 pp: 0; largest 0.0 pp; vs span-based prediction mean 0.00 pp
+5. lesions with any loss at 1 frame/s:
+      uid   fps  size_mm            site  first_span_s_g02  first_visible_s_g02  n_episodes_g02  loss_r1_g02  fvis_r1  loss_r2_g02  fvis_r2
+003-006_3 25.00      3.0           sigma             0.080                0.080              13        0.920    0.920        0.840    0.840
+003-003_4 25.00      9.0      descending             0.080                0.080              20        0.920    0.920        0.840    0.840
+003-004_3 25.00      2.0          rectum             0.120                0.120               9        0.880    0.880        0.760    0.760
+002-007_1 25.00      5.0       ascending             0.360                0.360               7        0.640    0.640        0.280    0.280
+002-003_9 25.00      2.0           sigma             0.360                0.360               8        0.640    0.640        0.280    0.280
+002-011_2 29.97      1.0      descending             0.467                0.467              13        0.533    0.533        0.066    0.066
+001-010_1 29.97      3.0      descending             0.501                0.501               8        0.499    0.499        0.000    0.000
+004-005_1 29.97      3.0 hepatic_flexure             0.601                0.601              15        0.399    0.399        0.000    0.000
+002-009_5 29.97      1.0          rectum             0.601                0.601               2        0.399    0.399        0.000    0.000
+001-007_5 29.97      2.0          rectum             0.734                0.734              15        0.266    0.266        0.000    0.000
+003-003_7 25.00      3.0           sigma             0.760                0.760              46        0.240    0.240        0.000    0.000
+002-011_5 29.97      1.0           sigma             0.767                0.767               7        0.233    0.233        0.000    0.000
+002-005_2 25.00      1.0          rectum             0.800                0.800               4        0.200    0.200        0.000    0.000
+002-005_4 25.00      2.0           sigma             0.840                0.840               6        0.160    0.160        0.000    0.000
+003-008_3 25.00      4.0           sigma             0.880                0.880              12        0.120    0.120        0.000    0.000
+001-006_5 29.97      2.0          rectum             0.968                0.968               8        0.032    0.032        0.000    0.000
+6. probability first kept annotated frame comes > 1 s after first appearance (mean), and never kept anywhere in the recording (mean):
+   r= 1: delay>1 s 11.1%; never 0.00%; mean delay 0.684 s, max 3.56 s
+   r= 2: delay>1 s 2.8%; never 0.00%; mean delay 0.312 s, max 3.05 s
+   r= 5: delay>1 s 1.5%; never 0.00%; mean delay 0.129 s, max 2.00 s
+   r=10: delay>1 s 0.4%; never 0.00%; mean delay 0.047 s, max 0.67 s
+   native fps among HP: {25.0: 34, 29.97: 20}
+
+===== exact versus grid (10,000 phases), largest per rate over all 132 lesions
+   r= 1: 0.000067
+   r= 2: 0.000068
+   r= 5: 0.000066
+   r=10: 0.000000
+
+===== episodes (0.2 s rule) that come before the longest episode
+   AD: median 4 (IQR 2 to 8), range 0 to 34; zero (first is longest) in 3
+   HP: median 3 (IQR 1 to 6), range 0 to 28; zero (first is longest) in 7
+
+===== adenoma minus hyperplastic, extra paired differences from the saved replicates
+   episodes per lesion, median: 3.50 (95% CI 0.00 to 7.50)
+   time to longest, median s: 0.25 (95% CI -6.72 to 19.14)
+   visible time, median s: -0.47 (95% CI -1.96 to 0.72)
+   total visible time, median s: 7.16 (95% CI -16.27 to 36.20)
+
+===== lesions with duplicate lesion-frame boxes (uid, histology, duplicates, boxes): [('003-001_1', 'AD', 3, 8643), ('003-005_1', 'HP', 1, 3680)]
+Other histologies (counted only): {'NO POLYP': 19, 'SSL': 2, 'OTHER': 1, 'TSA': 1}
+check5_extra_descriptives exit 0

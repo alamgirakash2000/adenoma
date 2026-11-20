@@ -1,0 +1,1218 @@
+
+=== run 2026-11-16T17:04:17 synthetic=False ===
+
+--- unit tests on constructed examples (exit 0, 0 s)
+ok test_runs_roundtrip
+ok test_single_positive_frame
+ok test_long_continuous_episode
+ok test_native_rate_keeps_everything
+ok test_contiguous_run_matches_formula
+ok test_noninteger_rate_ratio_exact_vs_grid
+ok test_bridged_gap_frames_stay_negative
+ok test_formula_is_lower_bound_on_loss
+ok test_episode_between_samples_delay
+ok test_delay_reaches_later_episode
+
+
+
+--- download metadata and annotation archives (exit 0, 135 s)
+Figshare version 2: 123 files, 63 selected (72.3 MB)
+  001-001_annotations.tar.gz: downloaded
+  001-002_annotations.tar.gz: downloaded
+  001-003_annotations.tar.gz: downloaded
+  001-004_annotations.tar.gz: downloaded
+  001-005_annotations.tar.gz: downloaded
+  001-006_annotations.tar.gz: downloaded
+  001-007_annotations.tar.gz: downloaded
+  001-008_annotations.tar.gz: downloaded
+  001-009_annotations.tar.gz: downloaded
+  001-010_annotations.tar.gz: downloaded
+  001-011_annotations.tar.gz: downloaded
+  001-012_annotations.tar.gz: downloaded
+  001-013_annotations.tar.gz: downloaded
+  001-014_annotations.tar.gz: downloaded
+  001-015_annotations.tar.gz: downloaded
+  002-001_annotations.tar.gz: downloaded
+  002-002_annotations.tar.gz: downloaded
+  002-003_annotations.tar.gz: downloaded
+  002-004_annotations.tar.gz: downloaded
+  002-005_annotations.tar.gz: downloaded
+  002-006_annotations.tar.gz: downloaded
+  002-007_annotations.tar.gz: downloaded
+  002-008_annotations.tar.gz: downloaded
+  002-009_annotations.tar.gz: downloaded
+  002-010_annotations.tar.gz: downloaded
+  002-011_annotations.tar.gz: downloaded
+  002-012_annotations.tar.gz: downloaded
+  002-013_annotations.tar.gz: downloaded
+  002-014_annotations.tar.gz: downloaded
+  002-015_annotations.tar.gz: downloaded
+  003-001_annotations.tar.gz: downloaded
+  003-002_annotations.tar.gz: downloaded
+  003-003_annotations.tar.gz: downloaded
+  003-004_annotations.tar.gz: downloaded
+  003-005_annotations.tar.gz: downloaded
+  003-006_annotations.tar.gz: downloaded
+  003-007_annotations.tar.gz: downloaded
+  003-008_annotations.tar.gz: downloaded
+  003-009_annotations.tar.gz: downloaded
+  003-010_annotations.tar.gz: downloaded
+  003-011_annotations.tar.gz: downloaded
+  003-012_annotations.tar.gz: downloaded
+  003-013_annotations.tar.gz: downloaded
+  003-014_annotations.tar.gz: downloaded
+  003-015_annotations.tar.gz: downloaded
+  004-001_annotations.tar.gz: downloaded
+  004-002_annotations.tar.gz: downloaded
+  004-003_annotations.tar.gz: downloaded
+  004-004_annotations.tar.gz: downloaded
+  004-005_annotations.tar.gz: downloaded
+  004-006_annotations.tar.gz: downloaded
+  004-007_annotations.tar.gz: downloaded
+  004-008_annotations.tar.gz: downloaded
+  004-009_annotations.tar.gz: downloaded
+  004-010_annotations.tar.gz: downloaded
+  004-011_annotations.tar.gz: downloaded
+  004-012_annotations.tar.gz: downloaded
+  004-013_annotations.tar.gz: downloaded
+  004-014_annotations.tar.gz: downloaded
+  004-015_annotations.tar.gz: downloaded
+  dataset_description.md: downloaded
+  lesion_info.csv: downloaded
+  video_info.csv: downloaded
+All files present and verified.
+
+
+
+--- extract annotations (exit 0, 128 s)
+[1/60] 001-001: 45465 XML, 3 lesion ids, issues={}
+[2/60] 001-002: 26164 XML, 0 lesion ids, issues={}
+[3/60] 001-003: 39611 XML, 2 lesion ids, issues={}
+[4/60] 001-004: 45663 XML, 2 lesion ids, issues={}
+[5/60] 001-005: 29161 XML, 1 lesion ids, issues={}
+[6/60] 001-006: 49901 XML, 7 lesion ids, issues={}
+[7/60] 001-007: 39580 XML, 6 lesion ids, issues={}
+[8/60] 001-008: 35740 XML, 0 lesion ids, issues={}
+[9/60] 001-009: 40700 XML, 2 lesion ids, issues={}
+[10/60] 001-010: 46424 XML, 3 lesion ids, issues={}
+[11/60] 001-011: 24006 XML, 0 lesion ids, issues={}
+[12/60] 001-012: 1 XML, 0 lesion ids, issues={}
+[13/60] 001-013: 22418 XML, 0 lesion ids, issues={}
+[14/60] 001-014: 28712 XML, 1 lesion ids, issues={}
+[15/60] 001-015: 31349 XML, 0 lesion ids, issues={}
+[16/60] 002-001: 25998 XML, 0 lesion ids, issues={}
+[17/60] 002-002: 24969 XML, 2 lesion ids, issues={}
+[18/60] 002-003: 48091 XML, 9 lesion ids, issues={}
+[19/60] 002-004: 31818 XML, 3 lesion ids, issues={}
+[20/60] 002-005: 40734 XML, 4 lesion ids, issues={}
+[21/60] 002-006: 52719 XML, 2 lesion ids, issues={}
+[22/60] 002-007: 50299 XML, 6 lesion ids, issues={}
+[23/60] 002-008: 33216 XML, 3 lesion ids, issues={}
+[24/60] 002-009: 29853 XML, 5 lesion ids, issues={}
+[25/60] 002-010: 25898 XML, 3 lesion ids, issues={}
+[26/60] 002-011: 38474 XML, 5 lesion ids, issues={}
+[27/60] 002-012: 34464 XML, 0 lesion ids, issues={}
+[28/60] 002-013: 24432 XML, 0 lesion ids, issues={}
+[29/60] 002-014: 56272 XML, 4 lesion ids, issues={}
+[30/60] 002-015: 20915 XML, 0 lesion ids, issues={}
+[31/60] 003-001: 51719 XML, 1 lesion ids, issues={}
+[32/60] 003-002: 50601 XML, 4 lesion ids, issues={}
+[33/60] 003-003: 105812 XML, 8 lesion ids, issues={}
+[34/60] 003-004: 75918 XML, 3 lesion ids, issues={}
+[35/60] 003-005: 123610 XML, 3 lesion ids, issues={}
+[36/60] 003-006: 102691 XML, 4 lesion ids, issues={}
+[37/60] 003-007: 58647 XML, 1 lesion ids, issues={}
+[38/60] 003-008: 51679 XML, 3 lesion ids, issues={}
+[39/60] 003-009: 58238 XML, 1 lesion ids, issues={}
+[40/60] 003-010: 56282 XML, 1 lesion ids, issues={}
+[41/60] 003-011: 63077 XML, 0 lesion ids, issues={}
+[42/60] 003-012: 96731 XML, 3 lesion ids, issues={}
+[43/60] 003-013: 73670 XML, 6 lesion ids, issues={}
+[44/60] 003-014: 77112 XML, 1 lesion ids, issues={}
+[45/60] 003-015: 111057 XML, 1 lesion ids, issues={}
+[46/60] 004-001: 25516 XML, 1 lesion ids, issues={}
+[47/60] 004-002: 34529 XML, 0 lesion ids, issues={}
+[48/60] 004-003: 33598 XML, 3 lesion ids, issues={}
+[49/60] 004-004: 33960 XML, 1 lesion ids, issues={}
+[50/60] 004-005: 22465 XML, 1 lesion ids, issues={}
+[51/60] 004-006: 40986 XML, 1 lesion ids, issues={}
+[52/60] 004-007: 29108 XML, 0 lesion ids, issues={}
+[53/60] 004-008: 22742 XML, 1 lesion ids, issues={}
+[54/60] 004-009: 30311 XML, 1 lesion ids, issues={}
+[55/60] 004-010: 24491 XML, 0 lesion ids, issues={}
+[56/60] 004-011: 48470 XML, 1 lesion ids, issues={}
+[57/60] 004-012: 23527 XML, 1 lesion ids, issues={}
+[58/60] 004-013: 54167 XML, 1 lesion ids, issues={}
+[59/60] 004-014: 36869 XML, 4 lesion ids, issues={}
+[60/60] 004-015: 54674 XML, 3 lesion ids, issues={}
+
+
+
+--- audit annotations and build lesion file (exit 0, 2 s)
+# Annotation audit
+
+- Recordings in video_info.csv: 60
+- Lesions in lesion_info.csv: 132
+- Histology classes: {'AD': 55, 'HP': 54, 'NO POLYP': 19, 'SSL': 2, 'OTHER': 1, 'TSA': 1}
+- Sites: {'sigma': 32, 'rectum': 30, 'ascending': 25, 'descending': 14, 'transverse': 12, 'hepatic_flexure': 8, 'caecum': 4, 'splenic_flexure': 4, 'cecum': 2, 'trasnverse': 1}
+- Region mapping: {'ascending': 'proximal', 'caecum': 'proximal', 'cecum': 'proximal', 'descending': 'distal', 'hepatic_flexure': 'proximal', 'rectum': 'distal', 'sigma': 'distal', 'splenic_flexure': 'distal', 'transverse': 'proximal', 'trasnverse': 'proximal'}
+- Size values not parsed as numbers: 0
+
+## Recordings
+
+- Annotation mode counts: {'all frames': 59, 'annotated frames only': 1}
+- Native fps values: {29.97: 36, 25.0: 23, 60.0: 1}
+- Index base counts: {0: 60}
+- Recordings with missing XML files: 0
+- Recordings with XML indices outside the frame range: 0
+
+## Lesions
+
+- Analysis-ready lesions: 132
+- Excluded lesions: 0
+- Annotation unique_ids not in lesion_info.csv: 0 []
+- Lesions with duplicate lesion-frame boxes: 2
+- Lesions with missing XML near the first appearance: 0
+
+Duplicates were removed. Frame indices were sorted numerically.
+Durations and sampling losses do not depend on the index base,
+because shifting all frames by one does not change gaps or phase coverage.
+
+
+
+--- prespecified analysis (exit 0, 22 s)
+Analyzed 132 lesions (55 adenomas, 54 hyperplastic) in 21 s. Exact-vs-grid max difference 0.0001.
+
+
+
+--- figures (exit 0, 3 s)
+Figures written to C:\Users\alamg\projects\adenoma-firstview\figures
+
+
+
+--- tables (exit 0, 1 s)
+Tables written to results/tables.docx
+
+
+
+=== run 2026-11-16T17:12:52 synthetic=False ===
+
+--- unit tests on constructed examples (exit 0, 0 s)
+ok test_runs_roundtrip
+ok test_single_positive_frame
+ok test_long_continuous_episode
+ok test_native_rate_keeps_everything
+ok test_contiguous_run_matches_formula
+ok test_noninteger_rate_ratio_exact_vs_grid
+ok test_bridged_gap_frames_stay_negative
+ok test_formula_is_lower_bound_on_loss
+ok test_episode_between_samples_delay
+ok test_delay_reaches_later_episode
+
+
+
+--- download metadata and annotation archives (exit 0, 2 s)
+Figshare version 2: 123 files, 63 selected (72.3 MB)
+  001-001_annotations.tar.gz: reused (md5 ok)
+  001-002_annotations.tar.gz: reused (md5 ok)
+  001-003_annotations.tar.gz: reused (md5 ok)
+  001-004_annotations.tar.gz: reused (md5 ok)
+  001-005_annotations.tar.gz: reused (md5 ok)
+  001-006_annotations.tar.gz: reused (md5 ok)
+  001-007_annotations.tar.gz: reused (md5 ok)
+  001-008_annotations.tar.gz: reused (md5 ok)
+  001-009_annotations.tar.gz: reused (md5 ok)
+  001-010_annotations.tar.gz: reused (md5 ok)
+  001-011_annotations.tar.gz: reused (md5 ok)
+  001-012_annotations.tar.gz: reused (md5 ok)
+  001-013_annotations.tar.gz: reused (md5 ok)
+  001-014_annotations.tar.gz: reused (md5 ok)
+  001-015_annotations.tar.gz: reused (md5 ok)
+  002-001_annotations.tar.gz: reused (md5 ok)
+  002-002_annotations.tar.gz: reused (md5 ok)
+  002-003_annotations.tar.gz: reused (md5 ok)
+  002-004_annotations.tar.gz: reused (md5 ok)
+  002-005_annotations.tar.gz: reused (md5 ok)
+  002-006_annotations.tar.gz: reused (md5 ok)
+  002-007_annotations.tar.gz: reused (md5 ok)
+  002-008_annotations.tar.gz: reused (md5 ok)
+  002-009_annotations.tar.gz: reused (md5 ok)
+  002-010_annotations.tar.gz: reused (md5 ok)
+  002-011_annotations.tar.gz: reused (md5 ok)
+  002-012_annotations.tar.gz: reused (md5 ok)
+  002-013_annotations.tar.gz: reused (md5 ok)
+  002-014_annotations.tar.gz: reused (md5 ok)
+  002-015_annotations.tar.gz: reused (md5 ok)
+  003-001_annotations.tar.gz: reused (md5 ok)
+  003-002_annotations.tar.gz: reused (md5 ok)
+  003-003_annotations.tar.gz: reused (md5 ok)
+  003-004_annotations.tar.gz: reused (md5 ok)
+  003-005_annotations.tar.gz: reused (md5 ok)
+  003-006_annotations.tar.gz: reused (md5 ok)
+  003-007_annotations.tar.gz: reused (md5 ok)
+  003-008_annotations.tar.gz: reused (md5 ok)
+  003-009_annotations.tar.gz: reused (md5 ok)
+  003-010_annotations.tar.gz: reused (md5 ok)
+  003-011_annotations.tar.gz: reused (md5 ok)
+  003-012_annotations.tar.gz: reused (md5 ok)
+  003-013_annotations.tar.gz: reused (md5 ok)
+  003-014_annotations.tar.gz: reused (md5 ok)
+  003-015_annotations.tar.gz: reused (md5 ok)
+  004-001_annotations.tar.gz: reused (md5 ok)
+  004-002_annotations.tar.gz: reused (md5 ok)
+  004-003_annotations.tar.gz: reused (md5 ok)
+  004-004_annotations.tar.gz: reused (md5 ok)
+  004-005_annotations.tar.gz: reused (md5 ok)
+  004-006_annotations.tar.gz: reused (md5 ok)
+  004-007_annotations.tar.gz: reused (md5 ok)
+  004-008_annotations.tar.gz: reused (md5 ok)
+  004-009_annotations.tar.gz: reused (md5 ok)
+  004-010_annotations.tar.gz: reused (md5 ok)
+  004-011_annotations.tar.gz: reused (md5 ok)
+  004-012_annotations.tar.gz: reused (md5 ok)
+  004-013_annotations.tar.gz: reused (md5 ok)
+  004-014_annotations.tar.gz: reused (md5 ok)
+  004-015_annotations.tar.gz: reused (md5 ok)
+  dataset_description.md: reused (md5 ok)
+  lesion_info.csv: reused (md5 ok)
+  video_info.csv: reused (md5 ok)
+All files present and verified.
+
+
+
+--- extract annotations (exit 0, 1 s)
+[1/60] 001-001: 45465 XML, 3 lesion ids, issues={}
+[2/60] 001-002: 26164 XML, 0 lesion ids, issues={}
+[3/60] 001-003: 39611 XML, 2 lesion ids, issues={}
+[4/60] 001-004: 45663 XML, 2 lesion ids, issues={}
+[5/60] 001-005: 29161 XML, 1 lesion ids, issues={}
+[6/60] 001-006: 49901 XML, 7 lesion ids, issues={}
+[7/60] 001-007: 39580 XML, 6 lesion ids, issues={}
+[8/60] 001-008: 35740 XML, 0 lesion ids, issues={}
+[9/60] 001-009: 40700 XML, 2 lesion ids, issues={}
+[10/60] 001-010: 46424 XML, 3 lesion ids, issues={}
+[11/60] 001-011: 24006 XML, 0 lesion ids, issues={}
+[12/60] 001-012: 42420 XML, 0 lesion ids, issues={}
+[13/60] 001-013: 22418 XML, 0 lesion ids, issues={}
+[14/60] 001-014: 28712 XML, 1 lesion ids, issues={}
+[15/60] 001-015: 31349 XML, 0 lesion ids, issues={}
+[16/60] 002-001: 25998 XML, 0 lesion ids, issues={}
+[17/60] 002-002: 24969 XML, 2 lesion ids, issues={}
+[18/60] 002-003: 48091 XML, 9 lesion ids, issues={}
+[19/60] 002-004: 31818 XML, 3 lesion ids, issues={}
+[20/60] 002-005: 40734 XML, 4 lesion ids, issues={}
+[21/60] 002-006: 52719 XML, 2 lesion ids, issues={}
+[22/60] 002-007: 50299 XML, 6 lesion ids, issues={}
+[23/60] 002-008: 33216 XML, 3 lesion ids, issues={}
+[24/60] 002-009: 29853 XML, 5 lesion ids, issues={}
+[25/60] 002-010: 25898 XML, 3 lesion ids, issues={}
+[26/60] 002-011: 38474 XML, 5 lesion ids, issues={}
+[27/60] 002-012: 34464 XML, 0 lesion ids, issues={}
+[28/60] 002-013: 24432 XML, 0 lesion ids, issues={}
+[29/60] 002-014: 56272 XML, 4 lesion ids, issues={}
+[30/60] 002-015: 20915 XML, 0 lesion ids, issues={}
+[31/60] 003-001: 51719 XML, 1 lesion ids, issues={}
+[32/60] 003-002: 50601 XML, 4 lesion ids, issues={}
+[33/60] 003-003: 105812 XML, 8 lesion ids, issues={}
+[34/60] 003-004: 75918 XML, 3 lesion ids, issues={}
+[35/60] 003-005: 123610 XML, 3 lesion ids, issues={}
+[36/60] 003-006: 102691 XML, 4 lesion ids, issues={}
+[37/60] 003-007: 58647 XML, 1 lesion ids, issues={}
+[38/60] 003-008: 51679 XML, 3 lesion ids, issues={}
+[39/60] 003-009: 58238 XML, 1 lesion ids, issues={}
+[40/60] 003-010: 56282 XML, 1 lesion ids, issues={}
+[41/60] 003-011: 63077 XML, 0 lesion ids, issues={}
+[42/60] 003-012: 96731 XML, 3 lesion ids, issues={}
+[43/60] 003-013: 73670 XML, 6 lesion ids, issues={}
+[44/60] 003-014: 77112 XML, 1 lesion ids, issues={}
+[45/60] 003-015: 111057 XML, 1 lesion ids, issues={}
+[46/60] 004-001: 25516 XML, 1 lesion ids, issues={}
+[47/60] 004-002: 34529 XML, 0 lesion ids, issues={}
+[48/60] 004-003: 33598 XML, 3 lesion ids, issues={}
+[49/60] 004-004: 33960 XML, 1 lesion ids, issues={}
+[50/60] 004-005: 22465 XML, 1 lesion ids, issues={}
+[51/60] 004-006: 40986 XML, 1 lesion ids, issues={}
+[52/60] 004-007: 29108 XML, 0 lesion ids, issues={}
+[53/60] 004-008: 22742 XML, 1 lesion ids, issues={}
+[54/60] 004-009: 30311 XML, 1 lesion ids, issues={}
+[55/60] 004-010: 24491 XML, 0 lesion ids, issues={}
+[56/60] 004-011: 48470 XML, 1 lesion ids, issues={}
+[57/60] 004-012: 23527 XML, 1 lesion ids, issues={}
+[58/60] 004-013: 54167 XML, 1 lesion ids, issues={}
+[59/60] 004-014: 36869 XML, 4 lesion ids, issues={}
+[60/60] 004-015: 54674 XML, 3 lesion ids, issues={}
+
+
+
+--- audit annotations and build lesion file (exit 0, 2 s)
+# Annotation audit
+
+- Recordings in video_info.csv: 60
+- Lesions in lesion_info.csv: 132
+- Histology classes: {'AD': 55, 'HP': 54, 'NO POLYP': 19, 'SSL': 2, 'OTHER': 1, 'TSA': 1}
+- Sites: {'sigma': 32, 'rectum': 30, 'ascending': 25, 'descending': 14, 'transverse': 12, 'hepatic_flexure': 8, 'caecum': 4, 'splenic_flexure': 4, 'cecum': 2, 'trasnverse': 1}
+- Region mapping: {'ascending': 'proximal', 'caecum': 'proximal', 'cecum': 'proximal', 'descending': 'distal', 'hepatic_flexure': 'proximal', 'rectum': 'distal', 'sigma': 'distal', 'splenic_flexure': 'distal', 'transverse': 'proximal', 'trasnverse': 'proximal'}
+- Size values not parsed as numbers: 0
+
+## Recordings
+
+- Annotation mode counts: {'all frames': 60}
+- Native fps values: {29.97: 36, 25.0: 23, 60.0: 1}
+- Index base counts: {0: 60}
+- Recordings with missing XML files: 0
+- Recordings with XML indices outside the frame range: 0
+
+## Lesions
+
+- Analysis-ready lesions: 132
+- Excluded lesions: 0
+- Annotation unique_ids not in lesion_info.csv: 0 []
+- Lesions with duplicate lesion-frame boxes: 2
+- Lesions with missing XML near the first appearance: 0
+
+Duplicates were removed. Frame indices were sorted numerically.
+Durations and sampling losses do not depend on the index base,
+because shifting all frames by one does not change gaps or phase coverage.
+
+
+
+--- prespecified analysis (exit 0, 23 s)
+Analyzed 132 lesions (55 adenomas, 54 hyperplastic) in 22 s. Exact-vs-grid max difference 0.0001.
+
+
+
+--- figures (exit 0, 3 s)
+Figures written to C:\Users\alamg\projects\adenoma-firstview\figures
+
+
+
+--- tables (exit 0, 1 s)
+Tables written to results/tables.docx
+
+
+
+=== run 2026-11-16T17:18:12 synthetic=False ===
+
+--- unit tests on constructed examples (exit 0, 0 s)
+ok test_runs_roundtrip
+ok test_single_positive_frame
+ok test_long_continuous_episode
+ok test_native_rate_keeps_everything
+ok test_contiguous_run_matches_formula
+ok test_noninteger_rate_ratio_exact_vs_grid
+ok test_bridged_gap_frames_stay_negative
+ok test_formula_is_lower_bound_on_loss
+ok test_episode_between_samples_delay
+ok test_delay_reaches_later_episode
+
+
+
+--- download metadata and annotation archives (exit 0, 2 s)
+Figshare version 2: 123 files, 63 selected (72.3 MB)
+  001-001_annotations.tar.gz: reused (md5 ok)
+  001-002_annotations.tar.gz: reused (md5 ok)
+  001-003_annotations.tar.gz: reused (md5 ok)
+  001-004_annotations.tar.gz: reused (md5 ok)
+  001-005_annotations.tar.gz: reused (md5 ok)
+  001-006_annotations.tar.gz: reused (md5 ok)
+  001-007_annotations.tar.gz: reused (md5 ok)
+  001-008_annotations.tar.gz: reused (md5 ok)
+  001-009_annotations.tar.gz: reused (md5 ok)
+  001-010_annotations.tar.gz: reused (md5 ok)
+  001-011_annotations.tar.gz: reused (md5 ok)
+  001-012_annotations.tar.gz: reused (md5 ok)
+  001-013_annotations.tar.gz: reused (md5 ok)
+  001-014_annotations.tar.gz: reused (md5 ok)
+  001-015_annotations.tar.gz: reused (md5 ok)
+  002-001_annotations.tar.gz: reused (md5 ok)
+  002-002_annotations.tar.gz: reused (md5 ok)
+  002-003_annotations.tar.gz: reused (md5 ok)
+  002-004_annotations.tar.gz: reused (md5 ok)
+  002-005_annotations.tar.gz: reused (md5 ok)
+  002-006_annotations.tar.gz: reused (md5 ok)
+  002-007_annotations.tar.gz: reused (md5 ok)
+  002-008_annotations.tar.gz: reused (md5 ok)
+  002-009_annotations.tar.gz: reused (md5 ok)
+  002-010_annotations.tar.gz: reused (md5 ok)
+  002-011_annotations.tar.gz: reused (md5 ok)
+  002-012_annotations.tar.gz: reused (md5 ok)
+  002-013_annotations.tar.gz: reused (md5 ok)
+  002-014_annotations.tar.gz: reused (md5 ok)
+  002-015_annotations.tar.gz: reused (md5 ok)
+  003-001_annotations.tar.gz: reused (md5 ok)
+  003-002_annotations.tar.gz: reused (md5 ok)
+  003-003_annotations.tar.gz: reused (md5 ok)
+  003-004_annotations.tar.gz: reused (md5 ok)
+  003-005_annotations.tar.gz: reused (md5 ok)
+  003-006_annotations.tar.gz: reused (md5 ok)
+  003-007_annotations.tar.gz: reused (md5 ok)
+  003-008_annotations.tar.gz: reused (md5 ok)
+  003-009_annotations.tar.gz: reused (md5 ok)
+  003-010_annotations.tar.gz: reused (md5 ok)
+  003-011_annotations.tar.gz: reused (md5 ok)
+  003-012_annotations.tar.gz: reused (md5 ok)
+  003-013_annotations.tar.gz: reused (md5 ok)
+  003-014_annotations.tar.gz: reused (md5 ok)
+  003-015_annotations.tar.gz: reused (md5 ok)
+  004-001_annotations.tar.gz: reused (md5 ok)
+  004-002_annotations.tar.gz: reused (md5 ok)
+  004-003_annotations.tar.gz: reused (md5 ok)
+  004-004_annotations.tar.gz: reused (md5 ok)
+  004-005_annotations.tar.gz: reused (md5 ok)
+  004-006_annotations.tar.gz: reused (md5 ok)
+  004-007_annotations.tar.gz: reused (md5 ok)
+  004-008_annotations.tar.gz: reused (md5 ok)
+  004-009_annotations.tar.gz: reused (md5 ok)
+  004-010_annotations.tar.gz: reused (md5 ok)
+  004-011_annotations.tar.gz: reused (md5 ok)
+  004-012_annotations.tar.gz: reused (md5 ok)
+  004-013_annotations.tar.gz: reused (md5 ok)
+  004-014_annotations.tar.gz: reused (md5 ok)
+  004-015_annotations.tar.gz: reused (md5 ok)
+  dataset_description.md: reused (md5 ok)
+  lesion_info.csv: reused (md5 ok)
+  video_info.csv: reused (md5 ok)
+All files present and verified.
+
+
+
+--- extract annotations (exit 0, 1 s)
+[1/60] 001-001: 45465 XML, 3 lesion ids, issues={}
+[2/60] 001-002: 26164 XML, 0 lesion ids, issues={}
+[3/60] 001-003: 39611 XML, 2 lesion ids, issues={}
+[4/60] 001-004: 45663 XML, 2 lesion ids, issues={}
+[5/60] 001-005: 29161 XML, 1 lesion ids, issues={}
+[6/60] 001-006: 49901 XML, 7 lesion ids, issues={}
+[7/60] 001-007: 39580 XML, 6 lesion ids, issues={}
+[8/60] 001-008: 35740 XML, 0 lesion ids, issues={}
+[9/60] 001-009: 40700 XML, 2 lesion ids, issues={}
+[10/60] 001-010: 46424 XML, 3 lesion ids, issues={}
+[11/60] 001-011: 24006 XML, 0 lesion ids, issues={}
+[12/60] 001-012: 42420 XML, 0 lesion ids, issues={}
+[13/60] 001-013: 22418 XML, 0 lesion ids, issues={}
+[14/60] 001-014: 28712 XML, 1 lesion ids, issues={}
+[15/60] 001-015: 31349 XML, 0 lesion ids, issues={}
+[16/60] 002-001: 25998 XML, 0 lesion ids, issues={}
+[17/60] 002-002: 24969 XML, 2 lesion ids, issues={}
+[18/60] 002-003: 48091 XML, 9 lesion ids, issues={}
+[19/60] 002-004: 31818 XML, 3 lesion ids, issues={}
+[20/60] 002-005: 40734 XML, 4 lesion ids, issues={}
+[21/60] 002-006: 52719 XML, 2 lesion ids, issues={}
+[22/60] 002-007: 50299 XML, 6 lesion ids, issues={}
+[23/60] 002-008: 33216 XML, 3 lesion ids, issues={}
+[24/60] 002-009: 29853 XML, 5 lesion ids, issues={}
+[25/60] 002-010: 25898 XML, 3 lesion ids, issues={}
+[26/60] 002-011: 38474 XML, 5 lesion ids, issues={}
+[27/60] 002-012: 34464 XML, 0 lesion ids, issues={}
+[28/60] 002-013: 24432 XML, 0 lesion ids, issues={}
+[29/60] 002-014: 56272 XML, 4 lesion ids, issues={}
+[30/60] 002-015: 20915 XML, 0 lesion ids, issues={}
+[31/60] 003-001: 51719 XML, 1 lesion ids, issues={}
+[32/60] 003-002: 50601 XML, 4 lesion ids, issues={}
+[33/60] 003-003: 105812 XML, 8 lesion ids, issues={}
+[34/60] 003-004: 75918 XML, 3 lesion ids, issues={}
+[35/60] 003-005: 123610 XML, 3 lesion ids, issues={}
+[36/60] 003-006: 102691 XML, 4 lesion ids, issues={}
+[37/60] 003-007: 58647 XML, 1 lesion ids, issues={}
+[38/60] 003-008: 51679 XML, 3 lesion ids, issues={}
+[39/60] 003-009: 58238 XML, 1 lesion ids, issues={}
+[40/60] 003-010: 56282 XML, 1 lesion ids, issues={}
+[41/60] 003-011: 63077 XML, 0 lesion ids, issues={}
+[42/60] 003-012: 96731 XML, 3 lesion ids, issues={}
+[43/60] 003-013: 73670 XML, 6 lesion ids, issues={}
+[44/60] 003-014: 77112 XML, 1 lesion ids, issues={}
+[45/60] 003-015: 111057 XML, 1 lesion ids, issues={}
+[46/60] 004-001: 25516 XML, 1 lesion ids, issues={}
+[47/60] 004-002: 34529 XML, 0 lesion ids, issues={}
+[48/60] 004-003: 33598 XML, 3 lesion ids, issues={}
+[49/60] 004-004: 33960 XML, 1 lesion ids, issues={}
+[50/60] 004-005: 22465 XML, 1 lesion ids, issues={}
+[51/60] 004-006: 40986 XML, 1 lesion ids, issues={}
+[52/60] 004-007: 29108 XML, 0 lesion ids, issues={}
+[53/60] 004-008: 22742 XML, 1 lesion ids, issues={}
+[54/60] 004-009: 30311 XML, 1 lesion ids, issues={}
+[55/60] 004-010: 24491 XML, 0 lesion ids, issues={}
+[56/60] 004-011: 48470 XML, 1 lesion ids, issues={}
+[57/60] 004-012: 23527 XML, 1 lesion ids, issues={}
+[58/60] 004-013: 54167 XML, 1 lesion ids, issues={}
+[59/60] 004-014: 36869 XML, 4 lesion ids, issues={}
+[60/60] 004-015: 54674 XML, 3 lesion ids, issues={}
+
+
+
+--- audit annotations and build lesion file (exit 0, 1 s)
+# Annotation audit
+
+- Recordings in video_info.csv: 60
+- Lesions in lesion_info.csv: 132
+- Histology classes: {'AD': 55, 'HP': 54, 'NO POLYP': 19, 'SSL': 2, 'OTHER': 1, 'TSA': 1}
+- Sites: {'sigma': 32, 'rectum': 30, 'ascending': 25, 'descending': 14, 'transverse': 12, 'hepatic_flexure': 8, 'caecum': 4, 'splenic_flexure': 4, 'cecum': 2, 'trasnverse': 1}
+- Region mapping: {'ascending': 'proximal', 'caecum': 'proximal', 'cecum': 'proximal', 'descending': 'distal', 'hepatic_flexure': 'proximal', 'rectum': 'distal', 'sigma': 'distal', 'splenic_flexure': 'distal', 'transverse': 'proximal', 'trasnverse': 'proximal'}
+- Size values not parsed as numbers: 0
+
+## Recordings
+
+- Annotation mode counts: {'all frames': 60}
+- Native fps values: {29.97: 36, 25.0: 23, 60.0: 1}
+- Index base counts: {0: 60}
+- Recordings with missing XML files: 0
+- Recordings with XML indices outside the frame range: 0
+
+## Lesions
+
+- Analysis-ready lesions: 132
+- Excluded lesions: 0
+- Annotation unique_ids not in lesion_info.csv: 0 []
+- Lesions with duplicate lesion-frame boxes: 2
+- Lesions with missing XML near the first appearance: 0
+
+Duplicates were removed. Frame indices were sorted numerically.
+Durations and sampling losses do not depend on the index base,
+because shifting all frames by one does not change gaps or phase coverage.
+
+
+
+--- prespecified analysis (exit 0, 19 s)
+Analyzed 132 lesions (55 adenomas, 54 hyperplastic) in 18 s. Exact-vs-grid max difference 0.0001.
+
+
+
+--- figures (exit 0, 2 s)
+Figures written to C:\Users\alamg\projects\adenoma-firstview\figures
+
+
+
+--- tables (exit 0, 1 s)
+Tables written to results/tables.docx
+
+
+
+=== run 2026-11-16T17:55:21 synthetic=False ===
+
+--- unit tests on constructed examples (exit 0, 1 s)
+ok test_runs_roundtrip
+ok test_single_positive_frame
+ok test_long_continuous_episode
+ok test_native_rate_keeps_everything
+ok test_contiguous_run_matches_formula
+ok test_noninteger_rate_ratio_exact_vs_grid
+ok test_bridged_gap_frames_stay_negative
+ok test_formula_is_lower_bound_on_loss
+ok test_episode_between_samples_delay
+ok test_delay_reaches_later_episode
+ok test_shared_clock_matches_single_lesion_and_union
+
+
+
+--- download metadata and annotation archives (exit 0, 79 s)
+Figshare 22202866 v2: 123 files, 63 selected (72.3 MB)
+  001-001_annotations.tar.gz: reused (md5 ok)
+  001-002_annotations.tar.gz: reused (md5 ok)
+  001-003_annotations.tar.gz: reused (md5 ok)
+  001-004_annotations.tar.gz: reused (md5 ok)
+  001-005_annotations.tar.gz: reused (md5 ok)
+  001-006_annotations.tar.gz: reused (md5 ok)
+  001-007_annotations.tar.gz: reused (md5 ok)
+  001-008_annotations.tar.gz: reused (md5 ok)
+  001-009_annotations.tar.gz: reused (md5 ok)
+  001-010_annotations.tar.gz: reused (md5 ok)
+  001-011_annotations.tar.gz: reused (md5 ok)
+  001-012_annotations.tar.gz: reused (md5 ok)
+  001-013_annotations.tar.gz: reused (md5 ok)
+  001-014_annotations.tar.gz: reused (md5 ok)
+  001-015_annotations.tar.gz: reused (md5 ok)
+  002-001_annotations.tar.gz: reused (md5 ok)
+  002-002_annotations.tar.gz: reused (md5 ok)
+  002-003_annotations.tar.gz: reused (md5 ok)
+  002-004_annotations.tar.gz: reused (md5 ok)
+  002-005_annotations.tar.gz: reused (md5 ok)
+  002-006_annotations.tar.gz: reused (md5 ok)
+  002-007_annotations.tar.gz: reused (md5 ok)
+  002-008_annotations.tar.gz: reused (md5 ok)
+  002-009_annotations.tar.gz: reused (md5 ok)
+  002-010_annotations.tar.gz: reused (md5 ok)
+  002-011_annotations.tar.gz: reused (md5 ok)
+  002-012_annotations.tar.gz: reused (md5 ok)
+  002-013_annotations.tar.gz: reused (md5 ok)
+  002-014_annotations.tar.gz: reused (md5 ok)
+  002-015_annotations.tar.gz: reused (md5 ok)
+  003-001_annotations.tar.gz: reused (md5 ok)
+  003-002_annotations.tar.gz: reused (md5 ok)
+  003-003_annotations.tar.gz: reused (md5 ok)
+  003-004_annotations.tar.gz: reused (md5 ok)
+  003-005_annotations.tar.gz: reused (md5 ok)
+  003-006_annotations.tar.gz: reused (md5 ok)
+  003-007_annotations.tar.gz: reused (md5 ok)
+  003-008_annotations.tar.gz: reused (md5 ok)
+  003-009_annotations.tar.gz: reused (md5 ok)
+  003-010_annotations.tar.gz: reused (md5 ok)
+  003-011_annotations.tar.gz: reused (md5 ok)
+  003-012_annotations.tar.gz: reused (md5 ok)
+  003-013_annotations.tar.gz: reused (md5 ok)
+  003-014_annotations.tar.gz: reused (md5 ok)
+  003-015_annotations.tar.gz: reused (md5 ok)
+  004-001_annotations.tar.gz: reused (md5 ok)
+  004-002_annotations.tar.gz: reused (md5 ok)
+  004-003_annotations.tar.gz: reused (md5 ok)
+  004-004_annotations.tar.gz: reused (md5 ok)
+  004-005_annotations.tar.gz: reused (md5 ok)
+  004-006_annotations.tar.gz: reused (md5 ok)
+  004-007_annotations.tar.gz: reused (md5 ok)
+  004-008_annotations.tar.gz: reused (md5 ok)
+  004-009_annotations.tar.gz: reused (md5 ok)
+  004-010_annotations.tar.gz: reused (md5 ok)
+  004-011_annotations.tar.gz: reused (md5 ok)
+  004-012_annotations.tar.gz: reused (md5 ok)
+  004-013_annotations.tar.gz: reused (md5 ok)
+  004-014_annotations.tar.gz: reused (md5 ok)
+  004-015_annotations.tar.gz: reused (md5 ok)
+  dataset_description.md: reused (md5 ok)
+  lesion_info.csv: reused (md5 ok)
+  video_info.csv: reused (md5 ok)
+Figshare 26472913 v1: 60 files, 60 selected (75.5 MB)
+  001-001.csv: downloaded
+  001-002.csv: downloaded
+  001-003.csv: downloaded
+  001-004.csv: downloaded
+  001-005.csv: downloaded
+  001-006.csv: downloaded
+  001-007.csv: downloaded
+  001-008.csv: downloaded
+  001-009.csv: downloaded
+  001-010.csv: downloaded
+  001-011.csv: downloaded
+  001-012.csv: downloaded
+  001-013.csv: downloaded
+  001-014.csv: downloaded
+  001-015.csv: downloaded
+  002-001.csv: downloaded
+  002-002.csv: downloaded
+  002-003.csv: downloaded
+  002-004.csv: downloaded
+  002-005.csv: downloaded
+  002-006.csv: downloaded
+  002-007.csv: downloaded
+  002-008.csv: downloaded
+  002-009.csv: downloaded
+  002-010.csv: downloaded
+  002-011.csv: downloaded
+  002-012.csv: downloaded
+  002-013.csv: downloaded
+  002-014.csv: downloaded
+  002-015.csv: downloaded
+  003-001.csv: downloaded
+  003-002.csv: downloaded
+  003-003.csv: downloaded
+  003-004.csv: downloaded
+  003-005.csv: downloaded
+  003-006.csv: downloaded
+  003-007.csv: downloaded
+  003-008.csv: downloaded
+  003-009.csv: downloaded
+  003-010.csv: downloaded
+  003-011.csv: downloaded
+  003-012.csv: downloaded
+  003-013.csv: downloaded
+  003-014.csv: downloaded
+  003-015.csv: downloaded
+  004-001.csv: downloaded
+  004-002.csv: downloaded
+  004-003.csv: downloaded
+  004-004.csv: downloaded
+  004-005.csv: downloaded
+  004-006.csv: downloaded
+  004-007.csv: downloaded
+  004-008.csv: downloaded
+  004-009.csv: downloaded
+  004-010.csv: downloaded
+  004-011.csv: downloaded
+  004-012.csv: downloaded
+  004-013.csv: downloaded
+  004-014.csv: downloaded
+  004-015.csv: downloaded
+All files present and verified.
+
+
+
+--- extract annotations (exit 0, 150 s)
+[1/60] 001-001: 45465 XML, 3 lesion ids, issues={}
+[2/60] 001-002: 26164 XML, 0 lesion ids, issues={}
+[3/60] 001-003: 39611 XML, 2 lesion ids, issues={}
+[4/60] 001-004: 45663 XML, 2 lesion ids, issues={}
+[5/60] 001-005: 29161 XML, 1 lesion ids, issues={}
+[6/60] 001-006: 49901 XML, 7 lesion ids, issues={}
+[7/60] 001-007: 39580 XML, 6 lesion ids, issues={}
+[8/60] 001-008: 35740 XML, 0 lesion ids, issues={}
+[9/60] 001-009: 40700 XML, 2 lesion ids, issues={}
+[10/60] 001-010: 46424 XML, 3 lesion ids, issues={}
+[11/60] 001-011: 24006 XML, 0 lesion ids, issues={}
+[12/60] 001-012: 42420 XML, 0 lesion ids, issues={}
+[13/60] 001-013: 22418 XML, 0 lesion ids, issues={}
+[14/60] 001-014: 28712 XML, 1 lesion ids, issues={}
+[15/60] 001-015: 31349 XML, 0 lesion ids, issues={}
+[16/60] 002-001: 25998 XML, 0 lesion ids, issues={}
+[17/60] 002-002: 24969 XML, 2 lesion ids, issues={}
+[18/60] 002-003: 48091 XML, 9 lesion ids, issues={}
+[19/60] 002-004: 31818 XML, 3 lesion ids, issues={}
+[20/60] 002-005: 40734 XML, 4 lesion ids, issues={}
+[21/60] 002-006: 52719 XML, 2 lesion ids, issues={}
+[22/60] 002-007: 50299 XML, 6 lesion ids, issues={}
+[23/60] 002-008: 33216 XML, 3 lesion ids, issues={}
+[24/60] 002-009: 29853 XML, 5 lesion ids, issues={}
+[25/60] 002-010: 25898 XML, 3 lesion ids, issues={}
+[26/60] 002-011: 38474 XML, 5 lesion ids, issues={}
+[27/60] 002-012: 34464 XML, 0 lesion ids, issues={}
+[28/60] 002-013: 24432 XML, 0 lesion ids, issues={}
+[29/60] 002-014: 56272 XML, 4 lesion ids, issues={}
+[30/60] 002-015: 20915 XML, 0 lesion ids, issues={}
+[31/60] 003-001: 51719 XML, 1 lesion ids, issues={}
+[32/60] 003-002: 50601 XML, 4 lesion ids, issues={}
+[33/60] 003-003: 105812 XML, 8 lesion ids, issues={}
+[34/60] 003-004: 75918 XML, 3 lesion ids, issues={}
+[35/60] 003-005: 123610 XML, 3 lesion ids, issues={}
+[36/60] 003-006: 102691 XML, 4 lesion ids, issues={}
+[37/60] 003-007: 58647 XML, 1 lesion ids, issues={}
+[38/60] 003-008: 51679 XML, 3 lesion ids, issues={}
+[39/60] 003-009: 58238 XML, 1 lesion ids, issues={}
+[40/60] 003-010: 56282 XML, 1 lesion ids, issues={}
+[41/60] 003-011: 63077 XML, 0 lesion ids, issues={}
+[42/60] 003-012: 96731 XML, 3 lesion ids, issues={}
+[43/60] 003-013: 73670 XML, 6 lesion ids, issues={}
+[44/60] 003-014: 77112 XML, 1 lesion ids, issues={}
+[45/60] 003-015: 111057 XML, 1 lesion ids, issues={}
+[46/60] 004-001: 25516 XML, 1 lesion ids, issues={}
+[47/60] 004-002: 34529 XML, 0 lesion ids, issues={}
+[48/60] 004-003: 33598 XML, 3 lesion ids, issues={}
+[49/60] 004-004: 33960 XML, 1 lesion ids, issues={}
+[50/60] 004-005: 22465 XML, 1 lesion ids, issues={}
+[51/60] 004-006: 40986 XML, 1 lesion ids, issues={}
+[52/60] 004-007: 29108 XML, 0 lesion ids, issues={}
+[53/60] 004-008: 22742 XML, 1 lesion ids, issues={}
+[54/60] 004-009: 30311 XML, 1 lesion ids, issues={}
+[55/60] 004-010: 24491 XML, 0 lesion ids, issues={}
+[56/60] 004-011: 48470 XML, 1 lesion ids, issues={}
+[57/60] 004-012: 23527 XML, 1 lesion ids, issues={}
+[58/60] 004-013: 54167 XML, 1 lesion ids, issues={}
+[59/60] 004-014: 36869 XML, 4 lesion ids, issues={}
+[60/60] 004-015: 54674 XML, 3 lesion ids, issues={}
+
+
+
+--- audit annotations and build lesion file (exit 0, 1 s)
+# Annotation audit
+
+- Recordings in video_info.csv: 60
+- Lesions in lesion_info.csv: 132
+- Histology classes: {'AD': 55, 'HP': 54, 'NO POLYP': 19, 'SSL': 2, 'OTHER': 1, 'TSA': 1}
+- Sites: {'sigma': 32, 'rectum': 30, 'ascending': 25, 'descending': 14, 'transverse': 12, 'hepatic_flexure': 8, 'caecum': 4, 'splenic_flexure': 4, 'cecum': 2, 'trasnverse': 1}
+- Region mapping: {'ascending': 'proximal', 'caecum': 'proximal', 'cecum': 'proximal', 'descending': 'distal', 'hepatic_flexure': 'proximal', 'rectum': 'distal', 'sigma': 'distal', 'splenic_flexure': 'distal', 'transverse': 'proximal', 'trasnverse': 'proximal'}
+- Size values not parsed as numbers: 0
+
+## Recordings
+
+- Annotation mode counts: {'all frames': 60}
+- Native fps values: {29.97: 36, 25.0: 23, 60.0: 1}
+- Index base counts: {0: 60}
+- Recordings with missing XML files: 0
+- Recordings with XML indices outside the frame range: 0
+
+## Lesions
+
+- Analysis-ready lesions: 132
+- Excluded lesions: 0
+- Annotation unique_ids not in lesion_info.csv: 0 []
+- Lesions with duplicate lesion-frame boxes: 2
+- Lesions with missing XML near the first appearance: 0
+
+Duplicates were removed. Frame indices were sorted numerically.
+Durations and sampling losses do not depend on the index base,
+because shifting all frames by one does not change gaps or phase coverage.
+
+
+
+--- prespecified analysis (exit 0, 19 s)
+Analyzed 132 lesions (55 adenomas, 54 hyperplastic) in 19 s. Exact-vs-grid max difference 0.0001.
+
+
+
+--- exploratory analyses (exit 0, 35 s)
+# Exploratory results (median / Q1 / Q3, or mean % with 95% CI)
+
+Phase files missing for: none
+
+## X1 Procedure phase at first view (adenoma)
+- insertion 7, withdrawal 48, outside 0, unknown 0, no labels 0
+- share first seen during insertion: 12.7 (3.9 to 22.4)
+- insertion-first: minutes until first withdrawal view 6.33 / 0.83 / 15.27
+- first withdrawal view duration, s: 1.99 / 1.04 / 4.81; under 1 s 21.2 (11.5 to 32.2)
+- first withdrawal view lost at 1/2/5/10 fps: 9.9 (5.1 to 15.4) / 3.4 (0.8 to 6.5) / 0.0 (0.0 to 0.0) / 0.0 (0.0 to 0.0)
+- hyperplastic share first seen during insertion: 20.4 (7.1 to 35.4)
+
+## X2 After the first view (adenoma)
+- time until seen again, s: 1.23 / 0.60 / 2.15
+- time until a view of at least 2 s, s: 1.43 / 0.00 / 4.06
+- time until last annotated frame, min: 2.10 / 1.30 / 3.64
+- separate views: 12 / 8 / 24
+
+## X3 Box size and position (adenoma)
+- box area at first frame, % of image: 0.40 / 0.21 / 0.86
+- box area during longest view, %: 3.35 / 2.14 / 8.24
+- first frame smaller than longest view: 96.4 (91.1 to 100.0)
+- centre distance first frame / longest view: 0.74 / 0.61 / 0.78 | 0.32 / 0.23 / 0.41
+- box >= 0.5%: reached 55, delay s 0.03 / 0.00 / 0.11, first view s 1.50, lost 1 fps 19.4 (12.4 to 27.0), 2 fps 8.6 (4.2 to 13.8)
+- box >= 1%: reached 55, delay s 0.10 / 0.04 / 0.65, first view s 0.80, lost 1 fps 37.6 (28.9 to 47.3), 2 fps 25.9 (17.9 to 34.9)
+- box >= 2%: reached 55, delay s 1.70 / 0.11 / 6.06, first view s 0.88, lost 1 fps 38.5 (29.3 to 48.1), 2 fps 26.9 (18.9 to 34.9)
+
+## X4 Loss across rates (adenoma first view)
+- 0.5 fps: 26.0 (19.2 to 34.1)   hyperplastic 26.1 (18.5 to 33.5)
+- 0.75 fps: 17.0 (11.0 to 23.9)   hyperplastic 18.2 (12.1 to 23.9)
+- 1 fps: 11.8 (6.4 to 18.0)   hyperplastic 13.1 (7.8 to 18.3)
+- 1.5 fps: 6.9 (2.9 to 11.6)   hyperplastic 7.9 (3.4 to 12.3)
+- 2 fps: 4.4 (1.3 to 8.1)   hyperplastic 5.7 (1.6 to 9.9)
+- 3 fps: 2.2 (0.3 to 4.6)   hyperplastic 4.0 (0.0 to 7.9)
+- 4 fps: 1.0 (0.0 to 2.4)   hyperplastic 3.5 (0.0 to 6.9)
+- 5 fps: 0.3 (0.0 to 1.0)   hyperplastic 3.0 (0.0 to 5.8)
+- 6 fps: 0.4 (0.0 to 1.2)   hyperplastic 2.4 (0.0 to 4.8)
+- 8 fps: 0.4 (0.0 to 1.2)   hyperplastic 1.4 (0.0 to 3.0)
+- 10 fps: 0.0 (0.0 to 0.0)   hyperplastic 0.7 (0.0 to 1.6)
+- 15 fps: 0.0 (0.0 to 0.0)   hyperplastic 0.0 (0.0 to 0.0)
+- lowest rate with mean loss <= 1%: 4 fps; <= 5%: 2 fps
+
+## X5 Per procedure (recordings with adenomas, shared clock)
+- recordings: 36
+- 1 fps: first view of >= 1 adenoma lost 17.9 (10.0 to 26.5); withdrawal view 14.7 (7.7 to 22.7)
+- 2 fps: first view of >= 1 adenoma lost 6.7 (1.9 to 12.5); withdrawal view 5.0 (1.1 to 9.8)
+- 5 fps: first view of >= 1 adenoma lost 0.5 (0.0 to 1.5); withdrawal view 0.0 (0.0 to 0.0)
+- 10 fps: first view of >= 1 adenoma lost 0.0 (0.0 to 0.0); withdrawal view 0.0 (0.0 to 0.0)
+
+## X6 Distal colon only, adenoma minus hyperplastic
+- n 19 vs 50; share under 1 s difference 3.6 (-22.0 to 31.1); loss at 1 fps difference 1.2 (-9.9 to 14.8); median duration difference s -0.97 (-2.92 to 1.23)
+
+Bootstrap stratified by study: True. Run time 34 s.
+
+
+
+--- figures (exit 0, 3 s)
+Figures written to C:\Users\alamg\projects\adenoma-firstview\figures
+
+
+
+--- tables (exit 0, 1 s)
+Tables written to results/tables.docx
+
+
+
+=== run 2026-11-16T18:04:34 synthetic=False ===
+
+--- unit tests on constructed examples (exit 0, 1 s)
+ok test_runs_roundtrip
+ok test_single_positive_frame
+ok test_long_continuous_episode
+ok test_native_rate_keeps_everything
+ok test_contiguous_run_matches_formula
+ok test_noninteger_rate_ratio_exact_vs_grid
+ok test_bridged_gap_frames_stay_negative
+ok test_formula_is_lower_bound_on_loss
+ok test_episode_between_samples_delay
+ok test_delay_reaches_later_episode
+ok test_shared_clock_matches_single_lesion_and_union
+
+
+
+--- download metadata and annotation archives (exit 0, 3 s)
+Figshare 22202866 v2: 123 files, 63 selected (72.3 MB)
+  001-001_annotations.tar.gz: reused (md5 ok)
+  001-002_annotations.tar.gz: reused (md5 ok)
+  001-003_annotations.tar.gz: reused (md5 ok)
+  001-004_annotations.tar.gz: reused (md5 ok)
+  001-005_annotations.tar.gz: reused (md5 ok)
+  001-006_annotations.tar.gz: reused (md5 ok)
+  001-007_annotations.tar.gz: reused (md5 ok)
+  001-008_annotations.tar.gz: reused (md5 ok)
+  001-009_annotations.tar.gz: reused (md5 ok)
+  001-010_annotations.tar.gz: reused (md5 ok)
+  001-011_annotations.tar.gz: reused (md5 ok)
+  001-012_annotations.tar.gz: reused (md5 ok)
+  001-013_annotations.tar.gz: reused (md5 ok)
+  001-014_annotations.tar.gz: reused (md5 ok)
+  001-015_annotations.tar.gz: reused (md5 ok)
+  002-001_annotations.tar.gz: reused (md5 ok)
+  002-002_annotations.tar.gz: reused (md5 ok)
+  002-003_annotations.tar.gz: reused (md5 ok)
+  002-004_annotations.tar.gz: reused (md5 ok)
+  002-005_annotations.tar.gz: reused (md5 ok)
+  002-006_annotations.tar.gz: reused (md5 ok)
+  002-007_annotations.tar.gz: reused (md5 ok)
+  002-008_annotations.tar.gz: reused (md5 ok)
+  002-009_annotations.tar.gz: reused (md5 ok)
+  002-010_annotations.tar.gz: reused (md5 ok)
+  002-011_annotations.tar.gz: reused (md5 ok)
+  002-012_annotations.tar.gz: reused (md5 ok)
+  002-013_annotations.tar.gz: reused (md5 ok)
+  002-014_annotations.tar.gz: reused (md5 ok)
+  002-015_annotations.tar.gz: reused (md5 ok)
+  003-001_annotations.tar.gz: reused (md5 ok)
+  003-002_annotations.tar.gz: reused (md5 ok)
+  003-003_annotations.tar.gz: reused (md5 ok)
+  003-004_annotations.tar.gz: reused (md5 ok)
+  003-005_annotations.tar.gz: reused (md5 ok)
+  003-006_annotations.tar.gz: reused (md5 ok)
+  003-007_annotations.tar.gz: reused (md5 ok)
+  003-008_annotations.tar.gz: reused (md5 ok)
+  003-009_annotations.tar.gz: reused (md5 ok)
+  003-010_annotations.tar.gz: reused (md5 ok)
+  003-011_annotations.tar.gz: reused (md5 ok)
+  003-012_annotations.tar.gz: reused (md5 ok)
+  003-013_annotations.tar.gz: reused (md5 ok)
+  003-014_annotations.tar.gz: reused (md5 ok)
+  003-015_annotations.tar.gz: reused (md5 ok)
+  004-001_annotations.tar.gz: reused (md5 ok)
+  004-002_annotations.tar.gz: reused (md5 ok)
+  004-003_annotations.tar.gz: reused (md5 ok)
+  004-004_annotations.tar.gz: reused (md5 ok)
+  004-005_annotations.tar.gz: reused (md5 ok)
+  004-006_annotations.tar.gz: reused (md5 ok)
+  004-007_annotations.tar.gz: reused (md5 ok)
+  004-008_annotations.tar.gz: reused (md5 ok)
+  004-009_annotations.tar.gz: reused (md5 ok)
+  004-010_annotations.tar.gz: reused (md5 ok)
+  004-011_annotations.tar.gz: reused (md5 ok)
+  004-012_annotations.tar.gz: reused (md5 ok)
+  004-013_annotations.tar.gz: reused (md5 ok)
+  004-014_annotations.tar.gz: reused (md5 ok)
+  004-015_annotations.tar.gz: reused (md5 ok)
+  dataset_description.md: reused (md5 ok)
+  lesion_info.csv: reused (md5 ok)
+  video_info.csv: reused (md5 ok)
+Figshare 26472913 v1: 60 files, 60 selected (75.5 MB)
+  001-001.csv: reused (md5 ok)
+  001-002.csv: reused (md5 ok)
+  001-003.csv: reused (md5 ok)
+  001-004.csv: reused (md5 ok)
+  001-005.csv: reused (md5 ok)
+  001-006.csv: reused (md5 ok)
+  001-007.csv: reused (md5 ok)
+  001-008.csv: reused (md5 ok)
+  001-009.csv: reused (md5 ok)
+  001-010.csv: reused (md5 ok)
+  001-011.csv: reused (md5 ok)
+  001-012.csv: reused (md5 ok)
+  001-013.csv: reused (md5 ok)
+  001-014.csv: reused (md5 ok)
+  001-015.csv: reused (md5 ok)
+  002-001.csv: reused (md5 ok)
+  002-002.csv: reused (md5 ok)
+  002-003.csv: reused (md5 ok)
+  002-004.csv: reused (md5 ok)
+  002-005.csv: reused (md5 ok)
+  002-006.csv: reused (md5 ok)
+  002-007.csv: reused (md5 ok)
+  002-008.csv: reused (md5 ok)
+  002-009.csv: reused (md5 ok)
+  002-010.csv: reused (md5 ok)
+  002-011.csv: reused (md5 ok)
+  002-012.csv: reused (md5 ok)
+  002-013.csv: reused (md5 ok)
+  002-014.csv: reused (md5 ok)
+  002-015.csv: reused (md5 ok)
+  003-001.csv: reused (md5 ok)
+  003-002.csv: reused (md5 ok)
+  003-003.csv: reused (md5 ok)
+  003-004.csv: reused (md5 ok)
+  003-005.csv: reused (md5 ok)
+  003-006.csv: reused (md5 ok)
+  003-007.csv: reused (md5 ok)
+  003-008.csv: reused (md5 ok)
+  003-009.csv: reused (md5 ok)
+  003-010.csv: reused (md5 ok)
+  003-011.csv: reused (md5 ok)
+  003-012.csv: reused (md5 ok)
+  003-013.csv: reused (md5 ok)
+  003-014.csv: reused (md5 ok)
+  003-015.csv: reused (md5 ok)
+  004-001.csv: reused (md5 ok)
+  004-002.csv: reused (md5 ok)
+  004-003.csv: reused (md5 ok)
+  004-004.csv: reused (md5 ok)
+  004-005.csv: reused (md5 ok)
+  004-006.csv: reused (md5 ok)
+  004-007.csv: reused (md5 ok)
+  004-008.csv: reused (md5 ok)
+  004-009.csv: reused (md5 ok)
+  004-010.csv: reused (md5 ok)
+  004-011.csv: reused (md5 ok)
+  004-012.csv: reused (md5 ok)
+  004-013.csv: reused (md5 ok)
+  004-014.csv: reused (md5 ok)
+  004-015.csv: reused (md5 ok)
+All files present and verified.
+
+
+
+--- extract annotations (exit 0, 1 s)
+[1/60] 001-001: 45465 XML, 3 lesion ids, issues={}
+[2/60] 001-002: 26164 XML, 0 lesion ids, issues={}
+[3/60] 001-003: 39611 XML, 2 lesion ids, issues={}
+[4/60] 001-004: 45663 XML, 2 lesion ids, issues={}
+[5/60] 001-005: 29161 XML, 1 lesion ids, issues={}
+[6/60] 001-006: 49901 XML, 7 lesion ids, issues={}
+[7/60] 001-007: 39580 XML, 6 lesion ids, issues={}
+[8/60] 001-008: 35740 XML, 0 lesion ids, issues={}
+[9/60] 001-009: 40700 XML, 2 lesion ids, issues={}
+[10/60] 001-010: 46424 XML, 3 lesion ids, issues={}
+[11/60] 001-011: 24006 XML, 0 lesion ids, issues={}
+[12/60] 001-012: 42420 XML, 0 lesion ids, issues={}
+[13/60] 001-013: 22418 XML, 0 lesion ids, issues={}
+[14/60] 001-014: 28712 XML, 1 lesion ids, issues={}
+[15/60] 001-015: 31349 XML, 0 lesion ids, issues={}
+[16/60] 002-001: 25998 XML, 0 lesion ids, issues={}
+[17/60] 002-002: 24969 XML, 2 lesion ids, issues={}
+[18/60] 002-003: 48091 XML, 9 lesion ids, issues={}
+[19/60] 002-004: 31818 XML, 3 lesion ids, issues={}
+[20/60] 002-005: 40734 XML, 4 lesion ids, issues={}
+[21/60] 002-006: 52719 XML, 2 lesion ids, issues={}
+[22/60] 002-007: 50299 XML, 6 lesion ids, issues={}
+[23/60] 002-008: 33216 XML, 3 lesion ids, issues={}
+[24/60] 002-009: 29853 XML, 5 lesion ids, issues={}
+[25/60] 002-010: 25898 XML, 3 lesion ids, issues={}
+[26/60] 002-011: 38474 XML, 5 lesion ids, issues={}
+[27/60] 002-012: 34464 XML, 0 lesion ids, issues={}
+[28/60] 002-013: 24432 XML, 0 lesion ids, issues={}
+[29/60] 002-014: 56272 XML, 4 lesion ids, issues={}
+[30/60] 002-015: 20915 XML, 0 lesion ids, issues={}
+[31/60] 003-001: 51719 XML, 1 lesion ids, issues={}
+[32/60] 003-002: 50601 XML, 4 lesion ids, issues={}
+[33/60] 003-003: 105812 XML, 8 lesion ids, issues={}
+[34/60] 003-004: 75918 XML, 3 lesion ids, issues={}
+[35/60] 003-005: 123610 XML, 3 lesion ids, issues={}
+[36/60] 003-006: 102691 XML, 4 lesion ids, issues={}
+[37/60] 003-007: 58647 XML, 1 lesion ids, issues={}
+[38/60] 003-008: 51679 XML, 3 lesion ids, issues={}
+[39/60] 003-009: 58238 XML, 1 lesion ids, issues={}
+[40/60] 003-010: 56282 XML, 1 lesion ids, issues={}
+[41/60] 003-011: 63077 XML, 0 lesion ids, issues={}
+[42/60] 003-012: 96731 XML, 3 lesion ids, issues={}
+[43/60] 003-013: 73670 XML, 6 lesion ids, issues={}
+[44/60] 003-014: 77112 XML, 1 lesion ids, issues={}
+[45/60] 003-015: 111057 XML, 1 lesion ids, issues={}
+[46/60] 004-001: 25516 XML, 1 lesion ids, issues={}
+[47/60] 004-002: 34529 XML, 0 lesion ids, issues={}
+[48/60] 004-003: 33598 XML, 3 lesion ids, issues={}
+[49/60] 004-004: 33960 XML, 1 lesion ids, issues={}
+[50/60] 004-005: 22465 XML, 1 lesion ids, issues={}
+[51/60] 004-006: 40986 XML, 1 lesion ids, issues={}
+[52/60] 004-007: 29108 XML, 0 lesion ids, issues={}
+[53/60] 004-008: 22742 XML, 1 lesion ids, issues={}
+[54/60] 004-009: 30311 XML, 1 lesion ids, issues={}
+[55/60] 004-010: 24491 XML, 0 lesion ids, issues={}
+[56/60] 004-011: 48470 XML, 1 lesion ids, issues={}
+[57/60] 004-012: 23527 XML, 1 lesion ids, issues={}
+[58/60] 004-013: 54167 XML, 1 lesion ids, issues={}
+[59/60] 004-014: 36869 XML, 4 lesion ids, issues={}
+[60/60] 004-015: 54674 XML, 3 lesion ids, issues={}
+
+
+
+--- audit annotations and build lesion file (exit 0, 1 s)
+# Annotation audit
+
+- Recordings in video_info.csv: 60
+- Lesions in lesion_info.csv: 132
+- Histology classes: {'AD': 55, 'HP': 54, 'NO POLYP': 19, 'SSL': 2, 'OTHER': 1, 'TSA': 1}
+- Sites: {'sigma': 32, 'rectum': 30, 'ascending': 25, 'descending': 14, 'transverse': 12, 'hepatic_flexure': 8, 'caecum': 4, 'splenic_flexure': 4, 'cecum': 2, 'trasnverse': 1}
+- Region mapping: {'ascending': 'proximal', 'caecum': 'proximal', 'cecum': 'proximal', 'descending': 'distal', 'hepatic_flexure': 'proximal', 'rectum': 'distal', 'sigma': 'distal', 'splenic_flexure': 'distal', 'transverse': 'proximal', 'trasnverse': 'proximal'}
+- Size values not parsed as numbers: 0
+
+## Recordings
+
+- Annotation mode counts: {'all frames': 60}
+- Native fps values: {29.97: 36, 25.0: 23, 60.0: 1}
+- Index base counts: {0: 60}
+- Recordings with missing XML files: 0
+- Recordings with XML indices outside the frame range: 0
+
+## Lesions
+
+- Analysis-ready lesions: 132
+- Excluded lesions: 0
+- Annotation unique_ids not in lesion_info.csv: 0 []
+- Lesions with duplicate lesion-frame boxes: 2
+- Lesions with missing XML near the first appearance: 0
+
+Duplicates were removed. Frame indices were sorted numerically.
+Durations and sampling losses do not depend on the index base,
+because shifting all frames by one does not change gaps or phase coverage.
+
+
+
+--- prespecified analysis (exit 0, 20 s)
+Analyzed 132 lesions (55 adenomas, 54 hyperplastic) in 19 s. Exact-vs-grid max difference 0.0001.
+
+
+
+--- exploratory analyses (exit 0, 36 s)
+# Exploratory results (median / Q1 / Q3, or mean % with 95% CI)
+
+Phase files missing for: none
+
+## X1 Procedure phase at first view (adenoma)
+- insertion 7, withdrawal 48, outside 0, unknown 0, no labels 0
+- share first seen during insertion: 12.7 (3.9 to 22.4)
+- insertion-first: minutes until first withdrawal view 6.33 / 0.83 / 15.27
+- first withdrawal view duration, s: 1.99 / 1.04 / 4.81; under 1 s 21.2 (11.5 to 32.2)
+- first withdrawal view lost at 1/2/5/10 fps: 9.9 (5.1 to 15.4) / 3.4 (0.8 to 6.5) / 0.0 (0.0 to 0.0) / 0.0 (0.0 to 0.0)
+- hyperplastic share first seen during insertion: 20.4 (7.1 to 35.4)
+
+## X2 After the first view (adenoma)
+- time until seen again, s: 1.23 / 0.60 / 2.15
+- time until a view of at least 2 s, s: 1.43 / 0.00 / 4.06
+- time until last annotated frame, min: 2.10 / 1.30 / 3.64
+- separate views: 12 / 8 / 24
+
+## X3 Box size and position (adenoma)
+- box area at first frame, % of image: 0.40 / 0.21 / 0.86
+- box area during longest view, %: 3.35 / 2.14 / 8.24
+- first frame smaller than longest view: 96.4 (91.1 to 100.0)
+- centre distance first frame / longest view: 0.74 / 0.61 / 0.78 | 0.32 / 0.23 / 0.41
+- box >= 0.5%: reached 55, delay s 0.03 / 0.00 / 0.11, first view s 1.50, lost 1 fps 19.4 (12.4 to 27.0), 2 fps 8.6 (4.2 to 13.8)
+- box >= 1%: reached 55, delay s 0.10 / 0.04 / 0.65, first view s 0.80, lost 1 fps 37.6 (28.9 to 47.3), 2 fps 25.9 (17.9 to 34.9)
+- box >= 2%: reached 55, delay s 1.70 / 0.11 / 6.06, first view s 0.88, lost 1 fps 38.5 (29.3 to 48.1), 2 fps 26.9 (18.9 to 34.9)
+
+## X4 Loss across rates (adenoma first view)
+- 0.5 fps: 26.0 (19.2 to 34.1)   hyperplastic 26.1 (18.5 to 33.5)
+- 0.75 fps: 17.0 (11.0 to 23.9)   hyperplastic 18.2 (12.1 to 23.9)
+- 1 fps: 11.8 (6.4 to 18.0)   hyperplastic 13.1 (7.8 to 18.3)
+- 1.5 fps: 6.9 (2.9 to 11.6)   hyperplastic 7.9 (3.4 to 12.3)
+- 2 fps: 4.4 (1.3 to 8.1)   hyperplastic 5.7 (1.6 to 9.9)
+- 3 fps: 2.2 (0.3 to 4.6)   hyperplastic 4.0 (0.0 to 7.9)
+- 4 fps: 1.0 (0.0 to 2.4)   hyperplastic 3.5 (0.0 to 6.9)
+- 5 fps: 0.3 (0.0 to 1.0)   hyperplastic 3.0 (0.0 to 5.8)
+- 6 fps: 0.4 (0.0 to 1.2)   hyperplastic 2.4 (0.0 to 4.8)
+- 8 fps: 0.4 (0.0 to 1.2)   hyperplastic 1.4 (0.0 to 3.0)
+- 10 fps: 0.0 (0.0 to 0.0)   hyperplastic 0.7 (0.0 to 1.6)
+- 15 fps: 0.0 (0.0 to 0.0)   hyperplastic 0.0 (0.0 to 0.0)
+- lowest rate with mean loss <= 1%: 4 fps; <= 5%: 2 fps
+
+## X5 Per procedure (recordings with adenomas, shared clock)
+- recordings: 36
+- 1 fps: first view of >= 1 adenoma lost 17.9 (10.0 to 26.5); withdrawal view 14.7 (7.7 to 22.7)
+- 2 fps: first view of >= 1 adenoma lost 6.7 (1.9 to 12.5); withdrawal view 5.0 (1.1 to 9.8)
+- 5 fps: first view of >= 1 adenoma lost 0.5 (0.0 to 1.5); withdrawal view 0.0 (0.0 to 0.0)
+- 10 fps: first view of >= 1 adenoma lost 0.0 (0.0 to 0.0); withdrawal view 0.0 (0.0 to 0.0)
+
+## X6 Distal colon only, adenoma minus hyperplastic
+- n 19 vs 50; share under 1 s difference 3.6 (-22.0 to 31.1); loss at 1 fps difference 1.2 (-9.9 to 14.8); median duration difference s -0.97 (-2.92 to 1.23)
+
+Bootstrap stratified by study: True. Run time 35 s.
+
+
+
+--- figures (exit 0, 4 s)
+Figures written to C:\Users\alamg\projects\adenoma-firstview\figures
+
+
+
+--- tables (exit 0, 1 s)
+Tables written to results/tables.docx
+
+

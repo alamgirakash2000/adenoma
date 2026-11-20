@@ -1,0 +1,44 @@
+# Exact versions used for the real REAL-Colon run on 16 November 2026
+# (conda environment "adenoma-firstview" from environment.yml, Python 3.12.16, Windows 11).
+# Taken from `conda run -n adenoma-firstview pip list --format=freeze`
+# (`pip freeze` prints conda build paths instead of versions for conda packages).
+# Use the conda environment in environment.yml; this file records what was installed.
+
+# Direct dependencies
+numpy==2.5.5
+pandas==3.1.1
+matplotlib==3.11.2
+pillow==13.0.0
+requests==2.34.2
+python-docx==1.2.0
+pytest==9.2.0
+
+# Everything else installed in the environment
+certifi==2026.10.23
+charset-normalizer==3.5.2
+colorama==0.4.6
+contourpy==1.4.0
+cycler==0.12.1
+exceptiongroup==1.3.1
+fonttools==4.68.0
+idna==3.20
+iniconfig==2.3.1
+kiwisolver==1.5.1
+lxml==6.1.3
+munkres==1.1.4
+packaging==26.3
+pip==26.2.2
+pluggy==1.7.0
+Pygments==2.21.0
+pyparsing==3.3.3
+PySide6==6.11.3
+python-dateutil==4.0.0
+setuptools==84.2.1
+shiboken6==6.11.3
+tomli==2.5.0
+tornado==6.6.1
+typing_extensions==4.16.0
+tzdata==2026.6
+unicodedata2==18.0.0
+urllib3==2.8.0
+wheel==0.48.0

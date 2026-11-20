@@ -1,0 +1,14 @@
+4.2 grid_maxdiff = 0.000068  (limit 0.002) -> PASS
+
+4.3 lesions checked: 132
+  r= 1: loss < fvis in 0 lesions [] -> PASS; loss < fspan in 0; largest loss - fvis = 0.0400
+         max |exact - grid| at this rate = 0.000067
+  r= 2: loss < fvis in 0 lesions [] -> PASS; loss < fspan in 0; largest loss - fvis = 0.1600
+         max |exact - grid| at this rate = 0.000068
+  r= 5: loss < fvis in 0 lesions [] -> PASS; loss < fspan in 0; largest loss - fvis = 0.0010
+         max |exact - grid| at this rate = 0.000066
+  r=10: loss < fvis in 0 lesions [] -> PASS; loss < fspan in 0; largest loss - fvis = 0.0000
+         max |exact - grid| at this rate = 0.000000
+
+OVERALL: PASS
+check2_3_grid_and_bound exit 0

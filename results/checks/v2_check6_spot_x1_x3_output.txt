@@ -1,0 +1,21 @@
+
+003-005_2 (003-005, fps 25.0): first view 0.200 s, frames 83576..83580, views 22
+  X1 phase      independent=withdrawal pipeline=withdrawal (label at first frame: 'transverse'; one frame earlier: 'transverse')
+  X2 return s   independent=1.0800    pipeline=1.0800
+  X3 box area % independent=0.1831    pipeline=0.1831; centre distance independent=0.8228 pipeline=0.8228
+  -> MATCH
+
+001-009_1 (001-009, fps 29.97): first view 0.200 s, frames 2289..2294, views 17
+  X1 phase      independent=insertion  pipeline=insertion  (label at first frame: 'insertion'; one frame earlier: 'insertion')
+  X2 return s   independent=0.9676    pipeline=0.9676
+  X3 box area % independent=38.2988    pipeline=38.2988; centre distance independent=0.3748 pipeline=0.3748
+  -> MATCH
+
+001-004_2 (001-004, fps 29.97): first view 0.267 s, frames 22437..22444, views 10
+  X1 phase      independent=withdrawal pipeline=withdrawal (label at first frame: 'transverse'; one frame earlier: 'transverse')
+  X2 return s   independent=1.4681    pipeline=1.4681
+  X3 box area % independent=1.5122    pipeline=1.5122; centre distance independent=0.8158 pipeline=0.8158
+  -> MATCH
+
+OVERALL: PASS
+v2_check6_spot_x1_x3 exit 0

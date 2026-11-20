@@ -1,0 +1,71 @@
+# ---------------------------------------------------------------
+# Data (re-created by `python run_all.py` via src/download_data.py)
+# ---------------------------------------------------------------
+# Untouched REAL-Colon / phase-label downloads (~142 MB, CC BY 4.0,
+# fetched from Figshare with MD5 checks)
+data/raw/
+# Derived from data/raw by src/extract_annotations.py
+data/derived/
+# X8 detector checkpoints (AGPL-3.0, not for redistribution)
+data/x8_weights/
+# X8 extracted video frames
+data/x8_frames/
+# Partial downloads
+*.part
+
+# ---------------------------------------------------------------
+
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets
+.env
+.env.*
+
+# ---------------------------------------------------------------
+# Editors and OS
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock files
+~$*
+
+# Claude Code local settings
+.claude/settings.local.json

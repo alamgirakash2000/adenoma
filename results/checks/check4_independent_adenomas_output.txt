@@ -1,0 +1,40 @@
+Adenomas in lesions.json: 55. Median taken as sorted position 28 of 55.
+
+[shortest] 003-005_2  fps=25.0  first-appearance frames=5 (frames 83576..83580)
+  span s     independent=0.200000  pipeline=0.200000
+  visible s  independent=0.200000  pipeline=0.200000
+  loss@1/s   independent=0.800000000  pipeline=0.800000000  abs diff=0.00e+00
+  loss@2/s   independent=0.600000000  pipeline=0.600000000  abs diff=0.00e+00  duration-only=0.600000000
+  loss@5/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  loss@10/s  independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  -> MATCH
+
+[median] 001-006_3  fps=29.97  first-appearance frames=56 (frames 28327..28382)
+  span s     independent=1.868535  pipeline=1.868535
+  visible s  independent=1.868535  pipeline=1.868535
+  loss@1/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00
+  loss@2/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  loss@5/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  loss@10/s  independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  -> MATCH
+
+[longest] 002-006_2  fps=29.97  first-appearance frames=813 (frames 28138..28950)
+  span s     independent=27.127127  pipeline=27.127127
+  visible s  independent=27.127127  pipeline=27.127127
+  loss@1/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00
+  loss@2/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  loss@5/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  loss@10/s  independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  -> MATCH
+
+[most fragmented (extra)] 003-003_5  fps=25.0  first-appearance frames=21 (frames 89583..89608)
+  span s     independent=1.040000  pipeline=1.040000
+  visible s  independent=0.840000  pipeline=0.840000
+  loss@1/s   independent=0.200000000  pipeline=0.200000000  abs diff=0.00e+00
+  loss@2/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  loss@5/s   independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  loss@10/s  independent=0.000000000  pipeline=0.000000000  abs diff=0.00e+00  duration-only=0.000000000
+  -> MATCH
+
+OVERALL: PASS
+check4_independent_adenomas exit 0

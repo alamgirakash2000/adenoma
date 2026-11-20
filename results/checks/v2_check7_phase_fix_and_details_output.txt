@@ -1,0 +1,41 @@
+1. phase-numbering fix: first-frame phase, corrected vs original mapping
+   lesions whose first-frame phase differs between mappings: 1 [('002-003_4', 'unknown', 'insertion')]
+   002-003_4: histology HP, first annotated frame 0, pipeline phase_first_view 'insertion' (the original code would have fallen back to the most common known label of the view, which is the rule for an unknown first frame)
+   phase_index_base per recording: {1: 46}
+
+2. adenomas first seen during insertion
+      uid  size_mm   region  first_span_s  wd_time_from_first_view_min  wd_first_span_s  loss_r1  wd_loss_r1  box_area_first_frame_pct
+001-003_1      3.0   distal         0.534                          NaN              NaN    0.466         NaN                     2.548
+001-005_1      6.0   distal         3.036                       11.728            3.470    0.000        0.00                     2.309
+001-009_1     17.0   distal         0.200                          NaN              NaN    0.833         NaN                    38.299
+003-002_1      3.0 proximal         0.560                        0.509            1.000    0.440        0.00                     0.280
+003-002_4      3.0   distal         1.840                       25.915            0.640    0.000        0.36                     8.479
+004-014_1      3.0 proximal         1.935                        0.933            9.776    0.000        0.00                     0.145
+004-015_1      6.0   distal         1.568                          NaN              NaN    0.000         NaN                     1.545
+   hyperplastic first seen in insertion: 11 of 54
+   adenomas whose first withdrawal view is their first view: 48 of 52
+   adenomas with no annotated frame during withdrawal: 3
+
+3. rate sweep
+   AD: loss rises with rate in 1 lesion-steps: [('001-009_1', 5, 0.1668, 6, 0.2002, 0.2, 0.167)]
+   HP: loss rises with rate in 0 lesion-steps: []
+   adenoma raw means 3/4/5/6/8 fps: [0.02178, 0.00968, 0.00303, 0.00364, 0.00362] | minrate 1%: 4 5%: 2 | hp minrate 1%: 10 5%: 3
+
+4. first view counted once the box covers 1% of the screen (adenomas)
+   conspicuous first view shorter than primary first view: 44 of 55; longer: 6
+   conspicuous first view starts at the first annotated frame (delay 0): 13; starts after the primary first view ended: 8
+   loss at 1 fps higher with 1% rule: 30, lower: 3
+   conspicuous first view under 1 s: 30 of 55 (primary 13)
+   a5: conspicuous first views < 0.1 s 1, single frame 1, < 0.2 s 2, < 1 s 20
+   a5: median conspicuous first view 1.50 s, mean loss 1 fps 19.4%, 2 fps 8.6%, 5 fps 2.4%, 10 fps 1.1%
+   a10: conspicuous first views < 0.1 s 5, single frame 3, < 0.2 s 9, < 1 s 30
+   a10: median conspicuous first view 0.80 s, mean loss 1 fps 37.6%, 2 fps 25.9%, 5 fps 12.5%, 10 fps 5.5%
+   a20: conspicuous first views < 0.1 s 5, single frame 3, < 0.2 s 10, < 1 s 28
+   a20: median conspicuous first view 0.88 s, mean loss 1 fps 38.5%, 2 fps 26.9%, 5 fps 11.8%, 10 fps 5.6%
+
+5. box size and position by phase at first view (adenomas)
+   insertion (n = 7): first-frame box median 2.31% (IQR 0.91-5.51), first view median 1.57 s, loss 1 fps 24.8%
+   withdrawal (n = 48): first-frame box median 0.40% (IQR 0.21-0.73), first view median 1.99 s, loss 1 fps 10.0%
+   adenoma first-frame box below 1% of screen: 42 of 55; median ratio longest/first 8.0
+   hyperplastic first-frame box median 0.58% (IQR 0.29-0.82); longest view 3.19%
+v2_check7_phase_fix_and_details exit 0

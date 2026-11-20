@@ -1,0 +1,7 @@
+lesions.json byte-identical to v1: True (89000 vs 89000 bytes)
+results.json[raw]: 225 v1 keys, 225 v2 keys, only v1 [], only v2 [], differing values 0 [] -> PASS
+results.json[fmt]: 782 v1 keys, 782 v2 keys, only v1 [], only v2 [], differing values 0 [] -> PASS
+results.json[settings]: 7 v1 keys, 7 v2 keys, only v1 [], only v2 [], differing values 0 [] -> PASS
+annotation frame-list files identical to v1: 60 of 60 [] -> PASS
+OVERALL: PASS
+v2_check1_primary_unchanged exit 0

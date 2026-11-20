@@ -1,0 +1,18 @@
+# Conda environment for X8 step 2 (src/x8_detect.py) only. The other steps use environment.yml.
+# PyTorch comes from the CUDA 12.4 wheel index (NVIDIA driver 550 or newer). If CUDA is not
+# available, x8_detect.py runs on the CPU (slower, same results up to numerical noise).
+name: adenoma-x8
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - pillow
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch==2.5.1
+      - torchvision==0.20.1
+      - ultralytics==8.3.232
+      - huggingface_hub>=0.23

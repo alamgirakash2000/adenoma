@@ -1,0 +1,24 @@
+3.4 recordings with adenomas: 36; with exactly one adenoma: 22
+  r= 1: max |per-procedure - lesion-level| = 0.000084
+  r= 2: max |per-procedure - lesion-level| = 0.000083
+  r= 5: max |per-procedure - lesion-level| = 0.000166
+  r=10: max |per-procedure - lesion-level| = 0.000000
+  largest difference 0.000166 (limit 0.002) -> PASS
+  all recordings: max single loss <= per-procedure <= sum of losses: violations 0 below, 0 above -> PASS
+
+3.5 sweep versus primary
+  r= 1: per-lesion max |primary - sweep| = 0.00e+00 over 132 lesions -> PASS
+  r= 2: per-lesion max |primary - sweep| = 0.00e+00 over 132 lesions -> PASS
+  r= 5: per-lesion max |primary - sweep| = 0.00e+00 over 132 lesions -> PASS
+  r=10: per-lesion max |primary - sweep| = 0.00e+00 over 132 lesions -> PASS
+  ad mean r= 1: primary 0.118473 sweep 0.118473 -> PASS
+  ad mean r= 2: primary 0.043852 sweep 0.043852 -> PASS
+  ad mean r= 5: primary 0.003033 sweep 0.003033 -> PASS
+  ad mean r=10: primary 0.000000 sweep 0.000000 -> PASS
+  hp mean r= 1: primary 0.131149 sweep 0.131149 -> PASS
+  hp mean r= 2: primary 0.056773 sweep 0.056773 -> PASS
+  hp mean r= 5: primary 0.029630 sweep 0.029630 -> PASS
+  hp mean r=10: primary 0.007407 sweep 0.007407 -> PASS
+  first-view duration, max |primary - extra| = 0.00e+00
+OVERALL: PASS
+v2_check4_5_shared_clock_and_sweep exit 0

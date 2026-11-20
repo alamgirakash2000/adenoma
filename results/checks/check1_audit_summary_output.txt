@@ -1,0 +1,32 @@
+== Recordings
+video_info rows: 60 | annotation archives extracted: 60
+total frames (video_info num_frames): 2757723
+total XML files: 2757723 | total boxes: 351264
+annotation mode: {'all frames': 60}
+index base: {0: 60}
+native fps: {25.0: 23, 29.97: 36, 60.0: 1}
+fps by cohort: {'001': [np.float64(29.97), np.float64(60.0)], '002': [np.float64(25.0), np.float64(29.97)], '003': [np.float64(25.0)], '004': [np.float64(29.97)]}
+recordings with missing XML: 0 | total missing XML files: 0
+XML out of range: 0 | duplicate XML: 0
+n_xml vs num_frames (n_xml - num_frames): {0: 60}
+extraction issues: {}
+object <name> values: {'lesion': 351264}
+recording duration, min: median 22.0 range 11.6 - 82.4
+
+== Lesions
+lesion_info rows: 132 | histology: {'AD': 55, 'HP': 54, 'NO POLYP': 19, 'SSL': 2, 'OTHER': 1, 'TSA': 1}
+analysis-ready: 132 | by histology: {'AD': 55, 'HP': 54, 'NO POLYP': 19, 'SSL': 2, 'OTHER': 1, 'TSA': 1}
+excluded: 0 {}
+AD: 55 in 36 recordings | HP: 54 in 24 recordings
+recordings with >=1 lesion in lesion_info: 46 | with AD or HP: 43
+lesions with duplicate lesion-frame boxes: 2
+lesions with boxes outside the frame range: 0
+lesions with missing XML near first appearance: 0 []
+region: {('AD', 'proximal'): 36, ('AD', 'distal'): 19, ('HP', 'distal'): 50, ('HP', 'proximal'): 4, ('NO POLYP', 'proximal'): 11, ('NO POLYP', 'distal'): 8, ('OTHER', 'distal'): 1, ('SSL', 'proximal'): 1, ('SSL', 'distal'): 1, ('TSA', 'distal'): 1}
+site->region: {'ascending': 'proximal', 'caecum': 'proximal', 'cecum': 'proximal', 'descending': 'distal', 'hepatic_flexure': 'proximal', 'rectum': 'distal', 'sigma': 'distal', 'splenic_flexure': 'distal', 'transverse': 'proximal', 'trasnverse': 'proximal'}
+size_mm missing: 0
+AD + HP by cohort: {('001', 'AD'): 16, ('001', 'HP'): 7, ('002', 'AD'): 7, ('002', 'HP'): 31, ('003', 'AD'): 17, ('003', 'HP'): 14, ('004', 'AD'): 15, ('004', 'HP'): 2}
+
+== Versus dataset paper
+lesions 132 (paper 132) | adenomas 55 (paper 55) | boxes 351264 (paper 351,264) | frames 2757723 (paper 2,757,723)
+check1_audit_summary exit 0
